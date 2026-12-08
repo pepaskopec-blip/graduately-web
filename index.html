@@ -6,12 +6,12 @@
     <title>Graduately — příprava na maturitu</title>
     <meta
       name="description"
-      content="Vzdělávací aplikace k přípravě na maturitu. 13 předmětů, 625+ lekcí, 82 maturitních knih, GradAI tutor, Maturita nanečisto, denní streak, žebříček, PDF taháky i přihlášení přes Apple a Google — pro macOS, Windows, Linux, Android i iOS."
+      content="Vzdělávací aplikace k přípravě na maturitu. 25 předmětů podle RVP, 800+ lekcí, 12 typů středních škol, 82 maturitních knih, interaktivní průvodce, GradAI tutor, Maturita nanečisto, denní streak, žebříček i platby přes Stripe — pro macOS, Windows, Linux, Android i iOS."
     />
     <meta property="og:title" content="Graduately — příprava na maturitu" />
     <meta
       property="og:description"
-      content="Maturita? To dáme. 13 předmětů, 625+ lekcí, 82 knih četby, GradAI tutor, Maturita nanečisto, streak, žebříček a synchronizace mezi zařízeními."
+      content="Maturita? To dáme. 25 předmětů, 800+ lekcí, 12 profilů středních škol, 82 knih četby, interaktivní průvodce, GradAI tutor, Maturita nanečisto, streak, žebříček a synchronizace mezi zařízeními."
     />
     <meta property="og:type" content="website" />
     <meta property="og:image" content="https://graduately.skopec.dev/icon-512.png" />
@@ -437,7 +437,7 @@
         display: block;
       }
 
-      /* Highlights (New in 1.3) */
+      /* Highlights (New in 1.5) */
       .section-highlights {
         padding: 2rem 1.25rem 3.5rem;
       }
@@ -553,6 +553,63 @@
         letter-spacing: 0.06em;
         color: var(--teal);
         font-size: 0.7rem;
+      }
+
+      .schools-bar {
+        margin-top: 1.5rem;
+        border-radius: 1.25rem;
+        padding: 1.4rem 1.5rem;
+      }
+
+      .schools-bar__head {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 0.5rem 1rem;
+        margin-bottom: 0.9rem;
+      }
+
+      .schools-bar__title {
+        margin: 0;
+        font-family: var(--font-display);
+        font-size: 1.2rem;
+        font-weight: 600;
+        color: var(--ink);
+      }
+
+      .schools-bar__note {
+        margin: 0;
+        font-size: 0.875rem;
+        color: var(--ink-muted);
+      }
+
+      .schools-pills {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+        list-style: none;
+        padding: 0;
+        margin: 0;
+      }
+
+      .school-pill {
+        display: inline-flex;
+        align-items: center;
+        border-radius: 999px;
+        border: 1px solid rgba(255, 255, 255, 0.6);
+        background: rgba(255, 255, 255, 0.48);
+        padding: 0.375rem 0.8rem;
+        font-size: 0.825rem;
+        font-weight: 500;
+        color: var(--ink);
+      }
+
+      .school-pill--accent {
+        border-color: color-mix(in srgb, var(--accent) 45%, white);
+        background: color-mix(in srgb, var(--accent) 14%, rgba(255, 255, 255, 0.72));
+        color: var(--accent-deep);
+        font-weight: 600;
       }
 
       /* Features */
@@ -908,6 +965,9 @@
           padding-left: 3rem;
           padding-right: 3rem;
         }
+        .subjects-grid {
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+        }
         .section-features {
           padding-left: 3rem;
           padding-right: 3rem;
@@ -970,7 +1030,7 @@
             <span>Graduately</span>
           </a>
           <div class="nav-actions">
-            <a href="#novinky" class="btn-ghost btn-sm nav-hide-sm">Novinky 1.3</a>
+            <a href="#novinky" class="btn-ghost btn-sm nav-hide-sm">Novinky 1.5</a>
             <a href="#funkce" class="btn-ghost btn-sm">Co umí</a>
             <a href="#cenik" class="btn-ghost btn-sm nav-hide-sm">Ceník</a>
             <a href="#stahnout" class="btn-primary btn-sm">Stáhnout</a>
@@ -981,13 +1041,14 @@
           <div class="hero-copy">
             <div class="hero-badge rise">
               <span class="hero-badge__dot" aria-hidden="true"></span>
-              <span>Verze 1.3 · GradAI tutor, žebříček a účty přes Apple i Google</span>
+              <span>Verze 1.5 · 25 předmětů, 12 typů škol &amp; interaktivní průvodce</span>
             </div>
             <h1 class="hero-title rise rise-delay-1">Graduately</h1>
             <p class="hero-subtitle rise rise-delay-2">Maturita? To dáme.</p>
             <p class="hero-text rise rise-delay-3">
-              Kompletní příprava k maturitě v jedné aplikaci — 13 předmětů,
-              625+ lekcí, 82 knih četby, GradAI tutor, Maturita nanečisto,
+              Kompletní příprava k maturitě v jedné aplikaci — 25 předmětů podle
+              RVP, 800+ lekcí, 12 přednastavených typů středních škol, 82 knih
+              četby, interaktivní průvodce, GradAI tutor, Maturita nanečisto,
               denní streak se žebříčkem i cloudová synchronizace mezi všemi
               tvými zařízeními.
             </p>
@@ -997,11 +1058,11 @@
             </div>
             <div class="hero-stats rise rise-delay-4">
               <div class="stat-pill">
-                <span class="stat-pill__num">13</span>
+                <span class="stat-pill__num">25</span>
                 <span class="stat-pill__label">předmětů</span>
               </div>
               <div class="stat-pill">
-                <span class="stat-pill__num">625+</span>
+                <span class="stat-pill__num">800+</span>
                 <span class="stat-pill__label">lekcí &amp; kvízů</span>
               </div>
               <div class="stat-pill">
@@ -1027,49 +1088,51 @@
       <!-- Highlights -->
       <section id="novinky" class="section-highlights">
         <div class="container">
-          <h2 class="section-title">Nově ve verzi 1.3</h2>
+          <h2 class="section-title">Nově ve verzi 1.5</h2>
           <p class="section-lead">
-            Graduately teď spojuje osvědčenou látku se zaměřením na pravidelnost,
-            chytrého AI pomocníka a bezheslové účty na každém zařízení.
+            Graduately se rozrostlo pro všechny typy českých středních škol —
+            přidává 12 nových 4letých předmětů podle RVP, chytré přednastavení
+            oboru, interaktivního průvodce i přímé platby přes Stripe.
           </p>
 
           <div class="highlights-grid">
             <article class="highlight-card glass-strong">
-              <span class="highlight-kicker">AI doučovatel</span>
-              <h3 class="highlight-title">GradAI tutor</h3>
+              <span class="highlight-kicker">Rychlý start</span>
+              <h3 class="highlight-title">Interaktivní průvodce</h3>
               <p class="highlight-text">
-                Zeptej se na cokoli z maturitní látky, nech si vysvětlit složitý
-                příklad, rozebrat knihu z četby nebo vygenerovat cvičné otázky
-                přímo v aplikaci.
+                Při prvním spuštění si během chvilky nastavíš jazyk, vzhled i
+                typ školy, vyzkoušíš si živou otázku a poznáš všechny nástroje.
+                Průvodce lze kdykoli spustit znovu.
               </p>
             </article>
 
             <article class="highlight-card glass-strong">
-              <span class="highlight-kicker">Každodenní návyk</span>
-              <h3 class="highlight-title">Denní série &amp; Freeze</h3>
+              <span class="highlight-kicker">Podle tvé školy</span>
+              <h3 class="highlight-title">12 typů škol &amp; vlastní rozvrh</h3>
               <p class="highlight-text">
-                Stačí jedno cvičení denně a plamínek zůstane naživu. Týdenní
-                přehled tě drží v tempu a Streak Freeze ochrání sérii, když den
-                nestihneš.
+                Vyber si profil své střední školy nebo si poskládej vlastní
+                kombinaci předmětů — automaticky se přizpůsobí úvod, statistiky
+                i Maturita nanečisto.
               </p>
             </article>
 
             <article class="highlight-card glass-strong">
-              <span class="highlight-kicker">Motivace</span>
-              <h3 class="highlight-title">Žebříček studentů</h3>
+              <span class="highlight-kicker">Obsah podle RVP</span>
+              <h3 class="highlight-title">12 nových 4letých předmětů</h3>
               <p class="highlight-text">
-                Sbírej XP za dokončené lekce a kvízy a porovnej svůj postup s
-                ostatními podle XP, délky série i počtu splněných cvičení.
+                192 nových lekcí napříč 4 ročníky: Dějepis, Zeměpis, Ekonomika,
+                Účetnictví, Elektro, Strojírenství, Stavebnictví, Zdravotnictví,
+                Dějiny umění, Pedagogika, Právo i Gastro.
               </p>
             </article>
 
             <article class="highlight-card glass-strong">
-              <span class="highlight-kicker">Na všech zařízeních</span>
-              <h3 class="highlight-title">Apple &amp; Google účty</h3>
+              <span class="highlight-kicker">Na všech platformách</span>
+              <h3 class="highlight-title">Stripe platby &amp; portál</h3>
               <p class="highlight-text">
-                Přihlas se jedním kliknutím přes Apple nebo Google bez hesel na
-                macOS, iOS, Androidu, Windows i Linuxu — pro obnovu Premia i
-                cloudovou synchronizaci postupu.
+                Bezpečné odemčení Premia přes Stripe (vč. 7denní zkoušky zdarma),
+                automatická obnova přes Apple i Google účet a samoobslužná správa
+                předplatného a faktur.
               </p>
             </article>
           </div>
@@ -1079,30 +1142,31 @@
       <!-- Subjects -->
       <section id="predmety" class="section-subjects">
         <div class="container">
-          <h2 class="section-title">Třináct kompletních předmětů</h2>
+          <h2 class="section-title">Dvacet pět kompletních předmětů</h2>
           <p class="section-lead">
-            Všechny předměty jsou rozdělené na čtyři ročníky, lekce nebo
-            maturitní četbu — s rozhraním v češtině i angličtině.
+            Všechny předměty jsou rozdělené do čtyř ročníků podle RVP — s
+            přednastavením pro 12 typů středních škol, vlastním výběrem rozvrhu
+            a rozhraním v češtině i angličtině.
           </p>
 
           <div class="subjects-grid">
             <div class="subject-card glass">
-              <h3 class="subject-name">Jazyky a četba</h3>
+              <h3 class="subject-name">Jazyky a literatura</h3>
               <p class="subject-detail">
                 82 knih maturitní četby (zápisky, kvíz i řazení děje), mluvnice,
                 německé učebnice i poslech a psaní od A1 k maturitě.
               </p>
               <ul class="subject-pills">
                 <li class="subject-pill">
-                  <span class="subject-pill__code">CZ</span>
+                  <span class="subject-pill__code">ČJ</span>
                   <span>Český jazyk a literatura</span>
                 </li>
                 <li class="subject-pill">
-                  <span class="subject-pill__code">DE</span>
+                  <span class="subject-pill__code">NJ</span>
                   <span>Deutsch</span>
                 </li>
                 <li class="subject-pill">
-                  <span class="subject-pill__code">EN</span>
+                  <span class="subject-pill__code">AJ</span>
                   <span>Angličtina</span>
                 </li>
               </ul>
@@ -1111,12 +1175,12 @@
             <div class="subject-card glass">
               <h3 class="subject-name">IT, sítě a programování</h3>
               <p class="subject-detail">
-                Adresace, směrování a firewall, stavba PC a serverů, živý C#
-                editor přímo vedle výkladu, Windows, Word, Excel i databáze.
+                Adresace, VLAN, směrování a firewall, stavba PC a serverů, živý
+                C# editor přímo vedle výkladu, Windows, Office i databáze.
               </p>
               <ul class="subject-pills">
                 <li class="subject-pill">
-                  <span class="subject-pill__code">NET</span>
+                  <span class="subject-pill__code">PS</span>
                   <span>Správa počítačových sítí</span>
                 </li>
                 <li class="subject-pill">
@@ -1124,39 +1188,21 @@
                   <span>Technické vybavení</span>
                 </li>
                 <li class="subject-pill">
-                  <span class="subject-pill__code">C#</span>
+                  <span class="subject-pill__code">PRG</span>
                   <span>Programování</span>
                 </li>
                 <li class="subject-pill">
-                  <span class="subject-pill__code">SW</span>
+                  <span class="subject-pill__code">PV</span>
                   <span>Programové vybavení</span>
                 </li>
               </ul>
             </div>
 
             <div class="subject-card glass">
-              <h3 class="subject-name">Grafika a média</h3>
-              <p class="subject-detail">
-                Výkresy, kóty a 3D v AutoCADu, Photoshop, Premiere Pro,
-                Illustrator, After Effects a InDesign.
-              </p>
-              <ul class="subject-pills">
-                <li class="subject-pill">
-                  <span class="subject-pill__code">CAD</span>
-                  <span>Technická grafika</span>
-                </li>
-                <li class="subject-pill">
-                  <span class="subject-pill__code">GFX</span>
-                  <span>Prezentační grafika</span>
-                </li>
-              </ul>
-            </div>
-
-            <div class="subject-card glass">
-              <h3 class="subject-name">Matematika, příroda a společnost</h3>
+              <h3 class="subject-name">Matematika, příroda a zdraví</h3>
               <p class="subject-detail">
                 Příklady a rýsování na mřížku, středoškolská fyzika, chemie s
-                biologií, právo, ekonomie i filozofie.
+                biologií, anatomie, ošetřovatelství i základy farmakologie.
               </p>
               <ul class="subject-pills">
                 <li class="subject-pill">
@@ -1172,11 +1218,121 @@
                   <span>Základy přírodních věd</span>
                 </li>
                 <li class="subject-pill">
-                  <span class="subject-pill__code">OBN</span>
-                  <span>Občanská nauka</span>
+                  <span class="subject-pill__code">ZDR</span>
+                  <span>Zdravotnictví a somatologie</span>
                 </li>
               </ul>
             </div>
+
+            <div class="subject-card glass">
+              <h3 class="subject-name">Technika, elektro a stavba</h3>
+              <p class="subject-detail">
+                Elektrické obvody a PLC, materiály, CNC a hydraulika, pozemní
+                stavby, BIM i 2D a 3D výkresy v AutoCADu.
+              </p>
+              <ul class="subject-pills">
+                <li class="subject-pill">
+                  <span class="subject-pill__code">ELK</span>
+                  <span>Elektrotechnika</span>
+                </li>
+                <li class="subject-pill">
+                  <span class="subject-pill__code">STR</span>
+                  <span>Strojírenství</span>
+                </li>
+                <li class="subject-pill">
+                  <span class="subject-pill__code">STV</span>
+                  <span>Stavebnictví</span>
+                </li>
+                <li class="subject-pill">
+                  <span class="subject-pill__code">TG</span>
+                  <span>Technická grafika</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="subject-card glass">
+              <h3 class="subject-name">Společnost, ekonomika a právo</h3>
+              <p class="subject-detail">
+                Od pravěku po rok 1989, kartografie a ČR, filozofie, mikro i
+                makroekonomie, podvojné účetnictví, ústava i trestní právo.
+              </p>
+              <ul class="subject-pills">
+                <li class="subject-pill">
+                  <span class="subject-pill__code">DĚJ</span>
+                  <span>Dějepis</span>
+                </li>
+                <li class="subject-pill">
+                  <span class="subject-pill__code">ZEM</span>
+                  <span>Zeměpis</span>
+                </li>
+                <li class="subject-pill">
+                  <span class="subject-pill__code">ON</span>
+                  <span>Občanská nauka</span>
+                </li>
+                <li class="subject-pill">
+                  <span class="subject-pill__code">EKO</span>
+                  <span>Ekonomika</span>
+                </li>
+                <li class="subject-pill">
+                  <span class="subject-pill__code">ÚČT</span>
+                  <span>Účetnictví</span>
+                </li>
+                <li class="subject-pill">
+                  <span class="subject-pill__code">PRÁ</span>
+                  <span>Právo</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="subject-card glass">
+              <h3 class="subject-name">Umění, pedagogika a gastro</h3>
+              <p class="subject-detail">
+                Photoshop, Premiere Pro, Illustrator a After Effects, dějiny
+                umění a designu, psychologie, inkluze, výživa, HACCP i hotely.
+              </p>
+              <ul class="subject-pills">
+                <li class="subject-pill">
+                  <span class="subject-pill__code">PG</span>
+                  <span>Prezentační grafika</span>
+                </li>
+                <li class="subject-pill">
+                  <span class="subject-pill__code">DĚU</span>
+                  <span>Dějiny umění</span>
+                </li>
+                <li class="subject-pill">
+                  <span class="subject-pill__code">PED</span>
+                  <span>Pedagogika a psychologie</span>
+                </li>
+                <li class="subject-pill">
+                  <span class="subject-pill__code">GAS</span>
+                  <span>Gastronomie a hotelnictví</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="schools-bar glass-strong">
+            <div class="schools-bar__head">
+              <h3 class="schools-bar__title">Přednastavené profily středních škol</h3>
+              <p class="schools-bar__note">
+                Zobraz si jen předměty ze svého oboru — tvůj postup se nikdy nesmaže.
+              </p>
+            </div>
+            <ul class="schools-pills">
+              <li class="school-pill">Gymnázium</li>
+              <li class="school-pill">IT škola</li>
+              <li class="school-pill">Strojírenství / Technická</li>
+              <li class="school-pill">Elektrotechnická</li>
+              <li class="school-pill">Stavební</li>
+              <li class="school-pill">Umělecká a designová</li>
+              <li class="school-pill">Ekonomická / Obchodní</li>
+              <li class="school-pill">Zdravotnická / Přírodovědná</li>
+              <li class="school-pill">Pedagogická a sociální</li>
+              <li class="school-pill">Gastronomie a hotelnictví</li>
+              <li class="school-pill">Veřejná správa a právo</li>
+              <li class="school-pill">Všechny předměty</li>
+              <li class="school-pill school-pill--accent">+ Vlastní výběr</li>
+            </ul>
           </div>
         </div>
       </section>
@@ -1187,8 +1343,8 @@
           <h2 class="section-title">Jak to vypadá uvnitř</h2>
           <p class="section-lead">
             Čistý papírový design ve světlém i tmavém režimu, nativní macOS
-            Liquid Glass rozhraní, okamžité hledání (Cmd/Ctrl+K) a přepínač
-            čeština / angličtina.
+            Liquid Glass rozhraní, interaktivní průvodce, okamžité hledání
+            (Cmd/Ctrl+K) a přepínač čeština / angličtina.
           </p>
 
           <div class="features-list">
@@ -1197,8 +1353,9 @@
                 <h3 class="feature-title">GradAI tutor přímo u látky i četby</h3>
                 <p class="feature-text">
                   Nerozumíš zadání, potřebuješ shrnout knihu k maturitě nebo si
-                  procvičit konkrétní téma? GradAI odpovídá česky i anglicky
-                  přímo v aplikaci a vede tě krok za krokem.
+                  procvičit konkrétní téma z kteréhokoli z 25 předmětů? GradAI
+                  odpovídá česky i anglicky přímo v aplikaci a vede tě krok za
+                  krokem.
                 </p>
               </div>
               <div class="feature-media">
@@ -1216,8 +1373,8 @@
                   Maturita nanečisto, opakování chyb i PDF taháky
                 </h3>
                 <p class="feature-text">
-                  Spusť si časovaný test se známkou 1–5 z jednoho předmětu nebo
-                  vlastního mixu. Všechny chyby se automaticky ukládají do
+                  Spusť si časovaný test se známkou 1–5 z předmětů svého oboru
+                  nebo vlastního mixu. Všechny chyby se automaticky ukládají do
                   Opakování chyb, u každé otázky máš offline chytré vysvětlení z
                   látky a z každé lekce i knihy si vyexportuješ přehledný tahák
                   do PDF.
@@ -1226,7 +1383,7 @@
               <div class="feature-media">
                 <img
                   src="screenshots/exam-app.png"
-                  alt="Maturita nanečisto — výběr předmětů k mixování a délky zkoušky v Graduately 1.3"
+                  alt="Maturita nanečisto — výběr předmětů k mixování a délky zkoušky v Graduately"
                   loading="lazy"
                 />
               </div>
@@ -1244,7 +1401,7 @@
               <div class="feature-media">
                 <img
                   src="screenshots/leaderboard-app.png"
-                  alt="Žebříček studentů podle XP, série a splněných cvičení v Graduately 1.3"
+                  alt="Žebříček studentů podle XP, série a splněných cvičení v Graduately"
                   loading="lazy"
                 />
               </div>
@@ -1252,10 +1409,10 @@
 
             <article class="feature-card feature-card--reverse glass-strong">
               <div class="feature-body">
-                <h3 class="feature-title">82 knih maturitní četby a 4 ročníky</h3>
+                <h3 class="feature-title">82 knih maturitní četby a 25 předmětů</h3>
                 <p class="feature-text">
                   Každá z 82 maturitních knih má přehledné zápisky, kvíz i
-                  řazení děje. Všech 13 předmětů má vlastní barvu a jasně
+                  řazení děje. Všech 25 předmětů má vlastní barvu a jasně
                   rozdělené ročníky — včetně německých učebnic Neue Freunde, Aus
                   aller Welt a Bei uns zu Hause.
                 </p>
@@ -1263,7 +1420,7 @@
               <div class="feature-media">
                 <img
                   src="screenshots/books-app.png"
-                  alt="Přehled 82 knih maturitní četby v aplikaci Graduately 1.3"
+                  alt="Přehled 82 knih maturitní četby v aplikaci Graduately"
                   loading="lazy"
                 />
               </div>
@@ -1307,9 +1464,9 @@
               <p class="plan-price">0 Kč</p>
               <p class="plan-note">Na vyzkoušení všech předmětů</p>
               <ul class="plan-list">
-                <li><span class="plan-check">✓</span><span>První 3 lekce z 1. ročníku u všech 13 předmětů</span></li>
+                <li><span class="plan-check">✓</span><span>První 3 lekce z 1. ročníku u všech 25 předmětů</span></li>
                 <li><span class="plan-check">✓</span><span>5 ukázkových knih maturitní četby</span></li>
-                <li><span class="plan-check">✓</span><span>Denní streak a žebříček studentů</span></li>
+                <li><span class="plan-check">✓</span><span>12 typů škol, denní streak a žebříček</span></li>
                 <li><span class="plan-check">✓</span><span>Přihlášení přes Apple i Google</span></li>
               </ul>
             </article>
@@ -1321,7 +1478,7 @@
               <p class="plan-price">59 Kč / měs.</p>
               <p class="plan-note">Flexibilní na písemky a zkouškové</p>
               <ul class="plan-list">
-                <li><span class="plan-check">✓</span><span>Všech 625+ lekcí a 4 ročníky v 13 předmětech</span></li>
+                <li><span class="plan-check">✓</span><span>Všech 800+ lekcí a 4 ročníky ve 25 předmětech</span></li>
                 <li><span class="plan-check">✓</span><span>Všech 82 maturitních knih + PDF taháky</span></li>
                 <li><span class="plan-check">✓</span><span>GradAI tutor (25 zpráv denně)</span></li>
                 <li><span class="plan-check">✓</span><span>Maturita nanečisto, opakování chyb i sync</span></li>
@@ -1351,7 +1508,7 @@
               <p class="plan-note">Jednorázově · navždy bez předplatného</p>
               <ul class="plan-list">
                 <li><span class="plan-check">✓</span><span>Platíš jednou a máš vše napořád</span></li>
-                <li><span class="plan-check">✓</span><span>Všech 13 předmětů, 625+ lekcí i 82 knih</span></li>
+                <li><span class="plan-check">✓</span><span>Všech 25 předmětů, 800+ lekcí i 82 knih</span></li>
                 <li><span class="plan-check">✓</span><span>GradAI tutor, Maturita nanečisto i PDF</span></li>
                 <li><span class="plan-check">✓</span><span>Automatická obnova přes Apple / Google účet</span></li>
               </ul>
@@ -1359,8 +1516,10 @@
           </div>
 
           <p class="pricing-footnote">
-            Jedno Premium platí po přihlášení přes Apple nebo Google na všech
-            tvých zařízeních (macOS, iOS, Android, Windows i Linux).
+            Bezpečné platby přes Stripe se samoobslužnou správou předplatného a
+            faktur přímo z nastavení. Jedno Premium platí po přihlášení přes
+            Apple nebo Google na všech tvých zařízeních (macOS, iOS, Android,
+            Windows i Linux).
           </p>
         </div>
       </section>
@@ -1369,10 +1528,11 @@
       <section id="stahnout" class="section-download">
         <div class="container">
           <div class="download-panel glass-strong">
-            <h2 class="section-title">Stáhni Graduately 1.3</h2>
+            <h2 class="section-title">Stáhni Graduately 1.5</h2>
             <p class="section-lead">
               Stáhni instalátor pro své zařízení, rozbal ZIP a otevři ho — žádný
-              Terminál. Aplikace se pak udržuje aktuální sama a přes účet Apple
+              Terminál. Při prvním spuštění tě provede krátký interaktivní
+              průvodce, aplikace se pak udržuje aktuální sama a přes účet Apple
               nebo Google si přeneseš postup na další zařízení.
             </p>
 
@@ -1457,7 +1617,7 @@
         <div class="container footer-inner glass">
           <p class="footer-brand">Graduately</p>
           <p class="footer-meta">
-            Vzdělávací aplikace k přípravě na maturitu · Verze 1.3 · © 2026 Graduately ·
+            Vzdělávací aplikace k přípravě na maturitu · Verze 1.5 · © 2026 Graduately ·
             <a
               href="https://github.com/pepaskopec-blip/Graduately-releases"
               target="_blank"

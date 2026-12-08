@@ -1,7 +1,7 @@
 {
   "name": "Graduately",
   "short_name": "Graduately",
-  "description": "Příprava na maturitu — 13 předmětů, 625+ lekcí, 82 knih četby, GradAI tutor.",
+  "description": "Příprava na maturitu — 25 předmětů, 800+ lekcí, 12 typů škol, 82 knih četby, GradAI tutor.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#c8e4e0",

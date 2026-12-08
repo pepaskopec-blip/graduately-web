@@ -2,7 +2,7 @@
 
 **English** · [Česky](#česky)
 
-Promotional website and legal pages for **Graduately** (v1.3) — a Maturita exam preparation app for **macOS, Windows, Linux, Android, and iOS**.
+Promotional website and legal pages for **Graduately** (v1.5) — a Maturita exam preparation app for **macOS, Windows, Linux, Android, and iOS**.
 
 - **Live site:** [graduately.skopec.dev](https://graduately.skopec.dev)
 - **Installers & Releases:** [Graduately-releases](https://github.com/pepaskopec-blip/Graduately-releases)
@@ -10,11 +10,12 @@ Promotional website and legal pages for **Graduately** (v1.3) — a Maturita exa
 
 ## Structure
 
-- `index.html` — standalone static landing page (HTML + CSS) showcasing Graduately 1.3 (13 subjects, 625+ lessons, 82 reading-list books, GradAI tutor, daily streak, leaderboard, pricing, and downloads)
+- `index.html` — standalone static landing page (HTML + CSS) showcasing Graduately 1.5 (25 subjects, 800+ lessons, 12 school-type presets, 82 reading-list books, interactive onboarding tutorial, GradAI tutor, daily streak, leaderboard, Stripe-backed pricing, and downloads)
+- `billing-return.html` — bilingual Stripe Checkout & Customer Portal return page that deep-links back into the Graduately app
 - `privacy.html` — bilingual Privacy Policy (CZ + EN)
 - `terms.html` — bilingual Terms of Use (CZ + EN)
 - `eula.html` — bilingual End User License Agreement (CZ + EN)
-- `screenshots/` — Retina screenshots from Graduately 1.3 (`welcome-app.png`, `gradai-app.png`, `exam-app.png`, `leaderboard-app.png`, `books-app.png`, `german-app.png`)
+- `screenshots/` — Retina app screenshots (`welcome-app.png`, `gradai-app.png`, `exam-app.png`, `leaderboard-app.png`, `books-app.png`, `german-app.png`)
 - `favicon.svg`, `favicon.ico`, `favicon-*.png`, `apple-touch-icon.png`, `icon-*.png`, `site.webmanifest` — Graduately web icon suite & PWA manifest
 
 ---
@@ -23,7 +24,7 @@ Promotional website and legal pages for **Graduately** (v1.3) — a Maturita exa
 
 [Back to English](#graduately-web)
 
-Propagační web a právní stránky pro aplikaci **Graduately** (v1.3) — přípravu na maturitu pro **macOS, Windows, Linux, Android a iOS**.
+Propagační web a právní stránky pro aplikaci **Graduately** (v1.5) — přípravu na maturitu pro **macOS, Windows, Linux, Android a iOS**.
 
 - **Živá verze:** [graduately.skopec.dev](https://graduately.skopec.dev)
 - **Instalátory a aktualizace:** [Graduately-releases](https://github.com/pepaskopec-blip/Graduately-releases)
@@ -31,11 +32,12 @@ Propagační web a právní stránky pro aplikaci **Graduately** (v1.3) — př�
 
 ### Struktura
 
-- `index.html` — samostatná statická úvodní stránka (HTML + CSS) pro Graduately 1.3 (13 předmětů, 625+ lekcí, 82 maturitních knih, GradAI tutor, denní série, žebříček, ceník a odkazy ke stažení)
+- `index.html` — samostatná statická úvodní stránka (HTML + CSS) pro Graduately 1.5 (25 předmětů, 800+ lekcí, 12 profilů středních škol, 82 maturitních knih, interaktivní vstupní průvodce, GradAI tutor, denní série, žebříček, ceník se Stripe a odkazy ke stažení)
+- `billing-return.html` — dvojjazyčná návratová stránka po platbě ve Stripe / správě předplatného s přesměrováním zpět do aplikace Graduately
 - `privacy.html` — dvojjazyčné Zásady ochrany osobních údajů (CZ + EN)
 - `terms.html` — dvojjazyčné Podmínky používání (CZ + EN)
 - `eula.html` — dvojjazyčné Licenční ujednání koncového uživatele (CZ + EN)
-- `screenshots/` — Retina náhledy z Graduately 1.3 (`welcome-app.png`, `gradai-app.png`, `exam-app.png`, `leaderboard-app.png`, `books-app.png`, `german-app.png`)
+- `screenshots/` — Retina náhledy aplikace (`welcome-app.png`, `gradai-app.png`, `exam-app.png`, `leaderboard-app.png`, `books-app.png`, `german-app.png`)
 - `favicon.svg`, `favicon.ico`, `favicon-*.png`, `apple-touch-icon.png`, `icon-*.png`, `site.webmanifest` — sada webových ikon Graduately a PWA manifest
 
 ---
