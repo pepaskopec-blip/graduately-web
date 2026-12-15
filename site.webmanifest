@@ -1,21 +1,44 @@
 {
+  "id": "/",
   "name": "Graduately",
   "short_name": "Graduately",
   "description": "Příprava na maturitu — 25 předmětů, 800+ lekcí, interaktivní výuková videa, 12 typů škol, 82 knih četby, GradAI tutor.",
+  "lang": "cs",
+  "dir": "ltr",
   "start_url": "/",
+  "scope": "/",
   "display": "standalone",
   "background_color": "#c8e4e0",
   "theme_color": "#e07a5f",
+  "categories": ["education", "books", "productivity"],
   "icons": [
     {
       "src": "icon-192.png",
       "sizes": "192x192",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any"
     },
     {
       "src": "icon-512.png",
       "sizes": "512x512",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "screenshots/welcome-app.png",
+      "sizes": "2000x1408",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Úvodní obrazovka Graduately s 25 předměty"
+    },
+    {
+      "src": "screenshots/gradai-app.png",
+      "sizes": "2000x1400",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "GradAI tutor pro maturitu a literaturu"
     }
   ]
 }

@@ -1,0 +1,20 @@
+# Graduately
+
+> Graduately (v1.7) je česká vzdělávací aplikace pro kompletní přípravu na maturitu (státní i školní/profilovou podle RVP). Nabízí 25 čtyřletých předmětů, 800+ lekcí, interaktivní výuková videa s hlasem, 12 přednastavených profilů středních škol, rozbory 82 knih maturitní četby, AI tutora GradAI, testy Maturita nanečisto, PDF taháky, živý C# editor, denní sérii (streak) a žebříček studentů — nativně pro iOS, Android, macOS, Windows i Linux.
+
+## Hlavní stránky a zdroje
+
+- [Hlavní stránka Graduately](https://graduately.skopec.dev/): Přehled aplikace, 25 předmětů podle RVP, 12 typů škol, ukázky funkcí, ceník, časté dotazy a odkazy ke stažení.
+- [Kompletní dokumentace pro AI vyhledávače](https://graduately.skopec.dev/llms-full.txt): Podrobný seznam všech 25 předmětů, 12 profilů škol, funkcí, cen v Kč a odpovědí na časté dotazy (CZ + EN).
+- [Instalátory a vydání (GitHub Releases)](https://github.com/pepaskopec-blip/Graduately-releases): Přímé instalační balíčky pro macOS, Windows, Linux, Android (APK) a iOS.
+- [Zásady ochrany soukromí](https://graduately.skopec.dev/privacy.html): Zpracování údajů, offline režim, OAuth (Apple/Google), Supabase EU a platby App Store / Stripe.
+- [Podmínky používání](https://graduately.skopec.dev/terms.html): Pravidla účtů, tarifů Free a Premium a férového používání.
+- [Licenční ujednání (EULA)](https://graduately.skopec.dev/eula.html): Licenční podmínky pro všechny podporované platformy.
+
+## Klíčová fakta
+
+- **Verze:** 1.7
+- **Platformy:** iOS (26+), Android (8+), macOS (Apple Silicon), Windows (x64), Linux (x86_64 AppImage)
+- **Jazyky rozhraní:** Čeština, Angličtina
+- **Ceník:** Free (0 Kč), Měsíční (59 Kč / měsíc), Roční (349 Kč / rok, 7 dní zdarma), Maturitní pass (590 Kč jednorázově navždy)
+- **Kontakt:** pepa.skopec@gmail.com

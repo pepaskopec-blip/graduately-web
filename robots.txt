@@ -1,0 +1,69 @@
+# Robots.txt for Graduately (https://graduately.skopec.dev)
+# Welcomes all major search engines (Google, Seznam.cz, Bing, DuckDuckGo, Apple, Yandex, Baidu, Brave, Qwant)
+# and AI answer engines (ChatGPT/OpenAI, Claude, Perplexity, Gemini).
+
+User-agent: *
+Allow: /
+Disallow: /billing-return.html
+
+User-agent: Googlebot
+Allow: /
+Disallow: /billing-return.html
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: SeznamBot
+Allow: /
+Disallow: /billing-return.html
+
+User-agent: Bingbot
+Allow: /
+Disallow: /billing-return.html
+
+User-agent: DuckDuckBot
+Allow: /
+Disallow: /billing-return.html
+
+User-agent: Applebot
+Allow: /
+Disallow: /billing-return.html
+
+User-agent: YandexBot
+Allow: /
+Disallow: /billing-return.html
+
+User-agent: Baiduspider
+Allow: /
+Disallow: /billing-return.html
+
+User-agent: Qwantify
+Allow: /
+Disallow: /billing-return.html
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /billing-return.html
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /billing-return.html
+
+User-agent: GPTBot
+Allow: /
+Disallow: /billing-return.html
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /billing-return.html
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /billing-return.html
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /billing-return.html
+
+Host: graduately.skopec.dev
+Sitemap: https://graduately.skopec.dev/sitemap.xml
