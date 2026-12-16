@@ -15,9 +15,11 @@ Promotional website and legal pages for **Graduately** (v1.7) — a Maturita exa
 - `privacy.html` — bilingual Privacy Policy (CZ + EN)
 - `terms.html` — bilingual Terms of Use (CZ + EN)
 - `eula.html` — bilingual End User License Agreement (CZ + EN)
-- `screenshots/` — Retina app screenshots in WebP + PNG (`welcome-app`, `gradai-app`, `exam-app`, `leaderboard-app`, `books-app`, `german-app`)
-- `og-image.png`, `robots.txt`, `sitemap.xml`, `llms.txt`, `llms-full.txt`, `4e8b9c2d7a1f6035e9d4b2c8a7105f3e.txt`, `scripts/submit-search-engines.sh`, `SEO.md` — SEO, Open Graph social card, AI/LLM discovery, and IndexNow multi-search-engine submission suite
-- `favicon.svg`, `favicon.ico`, `favicon-*.png`, `apple-touch-icon.png`, `icon-*.png`, `site.webmanifest` — Graduately web icon suite & PWA manifest
+- `assets/screenshots/` — Retina app screenshots in WebP + PNG (`welcome-app`, `gradai-app`, `exam-app`, `leaderboard-app`, `books-app`, `german-app`)
+- `assets/icons/` & `assets/site.webmanifest` — Graduately web icon suite (`favicon.svg`, `favicon.ico`, `favicon-*.png`, `apple-touch-icon.png`, `icon-*.png`) & PWA manifest
+- `assets/images/og-image.png` — Open Graph social card
+- `docs/SEO.md` & `scripts/submit-search-engines.sh` — SEO guide and IndexNow multi-search-engine submission script
+- `robots.txt`, `sitemap.xml`, `llms.txt`, `llms-full.txt`, `BingSiteAuth.xml`, `4e8b9c2d7a1f6035e9d4b2c8a7105f3e.txt` — root-level crawler, AI/LLM discovery, and search-engine verification files
 
 ---
 
@@ -38,9 +40,11 @@ Propagační web a právní stránky pro aplikaci **Graduately** (v1.7) — př�
 - `privacy.html` — dvojjazyčné Zásady ochrany osobních údajů (CZ + EN)
 - `terms.html` — dvojjazyčné Podmínky používání (CZ + EN)
 - `eula.html` — dvojjazyčné Licenční ujednání koncového uživatele (CZ + EN)
-- `screenshots/` — Retina náhledy aplikace ve WebP i PNG (`welcome-app`, `gradai-app`, `exam-app`, `leaderboard-app`, `books-app`, `german-app`)
-- `og-image.png`, `robots.txt`, `sitemap.xml`, `llms.txt`, `llms-full.txt`, `4e8b9c2d7a1f6035e9d4b2c8a7105f3e.txt`, `scripts/submit-search-engines.sh`, `SEO.md` — SEO, sdílecí Open Graph karta, soubory pro AI vyhledávače a hromadné odesílání přes IndexNow
-- `favicon.svg`, `favicon.ico`, `favicon-*.png`, `apple-touch-icon.png`, `icon-*.png`, `site.webmanifest` — sada webových ikon Graduately a PWA manifest
+- `assets/screenshots/` — Retina náhledy aplikace ve WebP i PNG (`welcome-app`, `gradai-app`, `exam-app`, `leaderboard-app`, `books-app`, `german-app`)
+- `assets/icons/` a `assets/site.webmanifest` — sada webových ikon Graduately (`favicon.svg`, `favicon.ico`, `favicon-*.png`, `apple-touch-icon.png`, `icon-*.png`) a PWA manifest
+- `assets/images/og-image.png` — sdílecí Open Graph karta
+- `docs/SEO.md` a `scripts/submit-search-engines.sh` — SEO dokumentace a skript pro hromadné odesílání přes IndexNow
+- `robots.txt`, `sitemap.xml`, `llms.txt`, `llms-full.txt`, `BingSiteAuth.xml`, `4e8b9c2d7a1f6035e9d4b2c8a7105f3e.txt` — kořenové soubory pro vyhledávače, AI crawlery a ověření vlastnictví domény
 
 ---
 

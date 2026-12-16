@@ -1,6 +1,6 @@
 # SEO & Přidání do vyhledávačů — Graduately
 
-Web **https://graduately.skopec.dev/** je technicky plně připravený pro všechny hlavní klasické i AI vyhledávače (`robots.txt`, `sitemap.xml`, `llms.txt`, `llms-full.txt`, `og-image.png`, Schema.org JSON-LD, WebP optimalizace, IndexNow).
+Web **https://graduately.skopec.dev/** je technicky plně připravený pro všechny hlavní klasické i AI vyhledávače (`robots.txt`, `sitemap.xml`, `llms.txt`, `llms-full.txt`, `assets/images/og-image.png`, Schema.org JSON-LD, WebP optimalizace, IndexNow).
 
 ## 1. Automatické odeslání přes IndexNow (Seznam.cz, Bing, DuckDuckGo, Yahoo, Ecosia, Qwant, Yandex, Naver)
 

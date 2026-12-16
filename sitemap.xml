@@ -9,37 +9,37 @@
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://graduately.skopec.dev/og-image.png</image:loc>
+      <image:loc>https://graduately.skopec.dev/assets/images/og-image.png</image:loc>
       <image:title>Graduately — aplikace na přípravu k maturitě</image:title>
       <image:caption>Kompletní příprava k maturitě v jedné aplikaci: 25 předmětů RVP, 800+ lekcí, 82 knih četby, AI tutor a Maturita nanečisto.</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://graduately.skopec.dev/screenshots/welcome-app.png</image:loc>
+      <image:loc>https://graduately.skopec.dev/assets/screenshots/welcome-app.png</image:loc>
       <image:title>Úvodní obrazovka Graduately</image:title>
       <image:caption>Úvodní obrazovka aplikace Graduately se studijními nástroji, denní sérií a barevnými kartami 25 maturitních předmětů.</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://graduately.skopec.dev/screenshots/gradai-app.png</image:loc>
+      <image:loc>https://graduately.skopec.dev/assets/screenshots/gradai-app.png</image:loc>
       <image:title>GradAI tutor pro maturitu</image:title>
       <image:caption>AI asistent GradAI vysvětlující látku a maturitní četbu krok za krokem v češtině i angličtině.</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://graduately.skopec.dev/screenshots/exam-app.png</image:loc>
+      <image:loc>https://graduately.skopec.dev/assets/screenshots/exam-app.png</image:loc>
       <image:title>Maturita nanečisto v Graduately</image:title>
       <image:caption>Časované maturitní testy nanečisto se známkou 1–5, opakováním chyb a exportem taháků do PDF.</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://graduately.skopec.dev/screenshots/leaderboard-app.png</image:loc>
+      <image:loc>https://graduately.skopec.dev/assets/screenshots/leaderboard-app.png</image:loc>
       <image:title>Žebříček studentů a denní streak</image:title>
       <image:caption>Denní série (streak), body XP a žebříček studentů připravujících se na maturitu v Graduately.</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://graduately.skopec.dev/screenshots/books-app.png</image:loc>
+      <image:loc>https://graduately.skopec.dev/assets/screenshots/books-app.png</image:loc>
       <image:title>82 knih maturitní četby</image:title>
       <image:caption>Přehled 82 rozborů knih k maturitní četbě se zápisky, kvízem, řazením děje a výukovým videem.</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://graduately.skopec.dev/screenshots/german-app.png</image:loc>
+      <image:loc>https://graduately.skopec.dev/assets/screenshots/german-app.png</image:loc>
       <image:title>Výuka němčiny a cvičení v Graduately</image:title>
       <image:caption>Interaktivní výuka jazyků (němčina, angličtina), poslech, cvičení a živý C# editor kódu v Graduately.</image:caption>
     </image:image>
