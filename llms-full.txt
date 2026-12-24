@@ -1,6 +1,6 @@
 # Graduately — Kompletní přehled (CZ & EN)
 
-> Graduately (verze 1.7) je multiplatformní vzdělávací aplikace určená studentům středních škol v České republice k systematické přípravě na státní (CERMAT) i profilovou/školní maturitu podle Rámcového vzdělávacího programu (RVP).
+> Graduately (verze 1.8) je multiplatformní vzdělávací aplikace určená studentům středních škol v České republice k systematické přípravě na státní (CERMAT) i profilovou/školní maturitu podle Rámcového vzdělávacího programu (RVP).
 
 - **Oficiální web:** https://graduately.skopec.dev/
 - **Stažení a vydání:** https://github.com/pepaskopec-blip/Graduately-releases
@@ -9,7 +9,7 @@
 
 ---
 
-## Klíčové funkce Graduately 1.7
+## Klíčové funkce Graduately 1.8
 
 1. **25 kompletních čtyřletých předmětů podle RVP (800+ lekcí & kvízů)**
    - **Jazyky a literatura:** Český jazyk a literatura (`ČJ`), Němčina / Deutsch (`NJ` — včetně učebnic *Neue Freunde*, *Aus aller Welt*, *Bei uns zu Hause*), Angličtina (`AJ`).
@@ -18,12 +18,12 @@
    - **Technika, elektro a stavba:** Elektrotechnika (`ELK`), Strojírenství (`STR`), Stavebnictví (`STV`), Technická grafika (`TG` — AutoCAD 2D/3D, BIM).
    - **Společnost, ekonomika a právo:** Dějepis (`DĚJ`), Zeměpis (`ZEM`), Občanská nauka (`ON`), Ekonomika (`EKO`), Účetnictví (`ÚČT`), Právo (`PRÁ`).
    - **Umění, pedagogika a gastro:** Prezentační grafika (`PG` — Photoshop, Premiere Pro, Illustrator, After Effects), Dějiny umění (`DĚU`), Pedagogika a psychologie (`PED`), Gastronomie a hotelnictví (`GAS`).
-2. **Interaktivní výuková videa s hlasem:** Animovaný výklad s přirozeným mluveným slovem, titulky a interaktivními kvízovými zastávkami na časové ose pro každou lekci, C# kód i všech 82 maturitních knih.
+2. **Interaktivní výuková videa a poslech se studiovým hlasem ElevenLabs:** Animovaný výklad s přirozeným předgenerovaným studiovým dabingem, titulky a interaktivními kvízovými zastávkami na časové ose pro každou lekci, C# kód i všech 82 maturitních knih, plus poslechová cvičení.
 3. **82 knih maturitní četby:** Kompletní studijní zápisky, rozbor díla, kvíz, řazení děje, výukové video a export taháku do PDF.
 4. **12 přednastavených profilů středních škol + vlastní výběr:** Gymnázium, IT škola, Strojírenství / Technická, Elektrotechnická, Stavební, Umělecká a designová, Ekonomická / Obchodní, Zdravotnická / Přírodovědná, Pedagogická a sociální, Gastronomie a hotelnictví, Veřejná správa a právo, Všechny předměty.
 5. **GradAI tutor:** Vestavěný AI studijní asistent (česky i anglicky) přímo u každé lekce i maturitní knihy.
 6. **Maturita nanečisto, Opakování chyb a PDF taháky:** Časované testy se známkou 1–5, automatické ukládání chyb, offline vysvětlení z látky a export přehledného taháku do PDF.
-7. **Motivace a synchronizace:** Denní série (streak) se Streak Freeze, body XP, žebříček studentů a cloudová synchronizace po přihlášení přes Apple nebo Google.
+7. **Profil, motivace a synchronizace:** Přehledná záložka Profil se sjednoceným Nastavením, denní série (streak) se Streak Freeze, body XP, žebříček studentů, platby přímo v aplikaci a cloudová synchronizace po přihlášení přes Apple nebo Google.
 8. **Offline režim:** Výklady, cvičení, kvízy, zápisky k maturitní četbě i Maturita nanečisto fungují plně offline.
 
 ## Podporované platformy
@@ -45,4 +45,4 @@
 
 ## English Summary
 
-**Graduately (v1.7)** is a cross-platform Czech Maturita high-school exam preparation app available on **iOS, Android, macOS, Windows, and Linux** with both Czech and English UI. It includes **25 four-year RVP curriculum subjects**, **800+ lessons and quizzes**, **interactive voiceover video lessons**, **12 high-school track presets**, **82 Maturita reading-list book guides**, an embedded **GradAI tutor**, timed **mock exams (Maturita nanečisto)**, **offline mistake review**, **PDF study sheet export**, a live **C# code editor**, **daily streaks**, **XP leaderboards**, and cross-device cloud sync via Apple or Google sign-in. Pricing starts at **0 CZK (Free)**, with Premium available at **59 CZK/month**, **349 CZK/year** (7-day free trial), or a one-time **590 CZK Graduation Pass**.
+**Graduately (v1.8)** is a cross-platform Czech Maturita high-school exam preparation app available on **iOS, Android, macOS, Windows, and Linux** with both Czech and English UI. It includes **25 four-year RVP curriculum subjects**, **800+ lessons and quizzes**, **interactive video lessons and listening exercises with ElevenLabs studio voiceover**, **12 high-school track presets**, **82 Maturita reading-list book guides**, an embedded **GradAI tutor**, timed **mock exams (Maturita nanečisto)**, **offline mistake review**, **PDF study sheet export**, a live **C# code editor**, a unified **Profile tab**, **daily streaks**, **XP leaderboards**, in-app Stripe & App Store billing, and cross-device cloud sync via Apple or Google sign-in. Pricing starts at **0 CZK (Free)**, with Premium available at **59 CZK/month**, **349 CZK/year** (7-day free trial), or a one-time **590 CZK Graduation Pass**.

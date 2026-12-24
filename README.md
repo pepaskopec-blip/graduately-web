@@ -2,7 +2,7 @@
 
 **English** · [Česky](#česky)
 
-Promotional website and legal pages for **Graduately** (v1.7) — a Maturita exam preparation app for **macOS, Windows, Linux, Android, and iOS**.
+Promotional website and legal pages for **Graduately** (v1.8) — a Maturita exam preparation app for **macOS, Windows, Linux, Android, and iOS**.
 
 - **Live site:** [graduately.skopec.dev](https://graduately.skopec.dev)
 - **Installers & Releases:** [Graduately-releases](https://github.com/pepaskopec-blip/Graduately-releases)
@@ -10,7 +10,7 @@ Promotional website and legal pages for **Graduately** (v1.7) — a Maturita exa
 
 ## Structure
 
-- `index.html` — standalone static landing page (HTML + CSS) showcasing Graduately 1.7 (25 subjects, 800+ lessons, interactive video lessons with voiceover, 12 school-type presets, 82 reading-list books, interactive onboarding tutorial, GradAI tutor, daily streak, leaderboard, App Store (iOS) & Stripe pricing, and downloads)
+- `index.html` — standalone static landing page (HTML + CSS) showcasing Graduately 1.8 (25 subjects, 800+ lessons, interactive video lessons & listening with ElevenLabs voiceover, unified Profile tab, 12 school-type presets, 82 reading-list books, interactive onboarding tutorial, GradAI tutor, daily streak, leaderboard, App Store (iOS) & in-app Stripe pricing, and downloads)
 - `billing-return.html` — bilingual Stripe Checkout & Customer Portal return page that deep-links back into the Graduately app
 - `privacy.html` — bilingual Privacy Policy (CZ + EN)
 - `terms.html` — bilingual Terms of Use (CZ + EN)
@@ -27,7 +27,7 @@ Promotional website and legal pages for **Graduately** (v1.7) — a Maturita exa
 
 [Back to English](#graduately-web)
 
-Propagační web a právní stránky pro aplikaci **Graduately** (v1.7) — přípravu na maturitu pro **macOS, Windows, Linux, Android a iOS**.
+Propagační web a právní stránky pro aplikaci **Graduately** (v1.8) — přípravu na maturitu pro **macOS, Windows, Linux, Android a iOS**.
 
 - **Živá verze:** [graduately.skopec.dev](https://graduately.skopec.dev)
 - **Instalátory a aktualizace:** [Graduately-releases](https://github.com/pepaskopec-blip/Graduately-releases)
@@ -35,7 +35,7 @@ Propagační web a právní stránky pro aplikaci **Graduately** (v1.7) — př�
 
 ### Struktura
 
-- `index.html` — samostatná statická úvodní stránka (HTML + CSS) pro Graduately 1.7 (25 předmětů, 800+ lekcí, interaktivní výuková videa s hlasem, 12 profilů středních škol, 82 maturitních knih, interaktivní vstupní průvodce, GradAI tutor, denní série, žebříček, ceník pro App Store i Stripe a odkazy ke stažení)
+- `index.html` — samostatná statická úvodní stránka (HTML + CSS) pro Graduately 1.8 (25 předmětů, 800+ lekcí, interaktivní výuková videa a poslech se studiovým hlasem ElevenLabs, záložka Profil, 12 profilů středních škol, 82 maturitních knih, interaktivní vstupní průvodce, GradAI tutor, denní série, žebříček, ceník pro App Store i Stripe v aplikaci a odkazy ke stažení)
 - `billing-return.html` — dvojjazyčná návratová stránka po platbě ve Stripe / správě předplatného s přesměrováním zpět do aplikace Graduately
 - `privacy.html` — dvojjazyčné Zásady ochrany osobních údajů (CZ + EN)
 - `terms.html` — dvojjazyčné Podmínky používání (CZ + EN)

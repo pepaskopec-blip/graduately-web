@@ -100,7 +100,7 @@
             "name": "Graduately — Aplikace na přípravu k maturitě, četba a testy",
             "description": "Aplikace na přípravu k maturitě: 25 předmětů RVP, 800+ lekcí, výuková videa, 82 knih četby, testy nanečisto a AI tutor. Pro iOS, Android, Mac, Windows i Linux.",
             "inLanguage": "cs-CZ",
-            "dateModified": "2026-12-15",
+            "dateModified": "2026-12-24",
             "isPartOf": {
               "@id": "https://graduately.skopec.dev/#website"
             },
@@ -125,7 +125,7 @@
             "applicationCategory": "EducationalApplication",
             "applicationSubCategory": "Příprava na maturitu",
             "operatingSystem": "iOS, Android, macOS, Windows, Linux",
-            "softwareVersion": "1.7",
+            "softwareVersion": "1.8",
             "inLanguage": ["cs", "en"],
             "isAccessibleForFree": true,
             "publisher": {
@@ -142,13 +142,13 @@
             ],
             "featureList": [
               "25 čtyřletých předmětů podle RVP a 800+ lekcí s kvízy",
-              "Interaktivní výuková videa s hlasem a titulky ke všem lekcím i knihám",
+              "Interaktivní výuková videa se studiovým hlasem ElevenLabs a titulky ke všem lekcím i knihám",
               "12 přednastavených profilů středních škol + vlastní rozvrh",
               "82 rozborů knih maturitní četby se zápisky, kvízem a řazením děje",
               "GradAI tutor v češtině i angličtině přímo u látky",
               "Maturita nanečisto se známkou 1–5, opakování chyb a export PDF taháků",
               "Živý C# editor kódu a rýsování na mřížku",
-              "Denní série (streak), body XP, žebříček studentů a cloudová synchronizace"
+              "Denní série (streak), body XP, žebříček studentů, záložka Profil a cloudová synchronizace"
             ],
             "offers": {
               "@type": "AggregateOffer",
@@ -715,7 +715,7 @@
         left: 1rem;
       }
 
-      /* Highlights (New in 1.7) */
+      /* Highlights (New in 1.8) */
       .section-highlights {
         padding: 2rem 1.25rem 3.5rem;
       }
@@ -1389,7 +1389,7 @@
             <span>Graduately</span>
           </a>
           <div class="nav-actions">
-            <a href="#novinky" class="btn-ghost btn-sm nav-hide-sm">Novinky 1.7</a>
+            <a href="#novinky" class="btn-ghost btn-sm nav-hide-sm">Novinky 1.8</a>
             <a href="#funkce" class="btn-ghost btn-sm">Co umí</a>
             <a href="#cenik" class="btn-ghost btn-sm nav-hide-sm">Ceník</a>
             <a href="#faq" class="btn-ghost btn-sm nav-hide-sm">Časté dotazy</a>
@@ -1401,7 +1401,7 @@
           <div class="hero-copy">
             <div class="hero-badge rise">
               <span class="hero-badge__dot" aria-hidden="true"></span>
-              <span>Verze 1.7 · Interaktivní výuková videa, 25 předmětů &amp; 12 typů škol</span>
+              <span>Verze 1.8 · Nový Profil, studiový hlas videí &amp; 25 předmětů</span>
             </div>
             <h1 class="hero-title rise rise-delay-1">Graduately</h1>
             <p class="hero-subtitle rise rise-delay-2">Maturita? To dáme.</p>
@@ -1460,51 +1460,51 @@
       <!-- Highlights -->
       <section id="novinky" class="section-highlights" aria-labelledby="novinky-heading">
         <div class="container">
-          <h2 id="novinky-heading" class="section-title">Nově ve verzi 1.7</h2>
+          <h2 id="novinky-heading" class="section-title">Nově ve verzi 1.8</h2>
           <p class="section-lead">
-            Graduately přináší interaktivní výuková videa s hlasem ke všem
-            lekcím i knihám, 25 předmětů podle RVP s výběrem oboru a nativní
-            předplatné přes Apple App Store (iOS) i Stripe.
+            Graduately 1.8 přináší novou záložku Profil se sjednoceným
+            Nastavením, studiový hlas ElevenLabs pro videa i poslech, platby
+            přímo v aplikaci a doladěné rozhraní napříč všemi platformami.
           </p>
 
           <div class="highlights-grid">
             <article class="highlight-card glass-strong">
-              <span class="highlight-kicker">Knihovna videí &amp; výklad</span>
-              <h3 class="highlight-title">Interaktivní výuková videa</h3>
+              <span class="highlight-kicker">Přehlednější navigace</span>
+              <h3 class="highlight-title">Nová záložka Profil</h3>
               <p class="highlight-text">
-                Animovaný výklad s přirozeným hlasem, titulky a kvízovými
-                zastávkami na časové ose pro každou lekci, C# kód i všech 82
-                maturitních knih.
+                Účet, předplatné i celé Nastavení najdeš na jednom místě v
+                záložce Profil na iOS, macOS, Androidu, Windows i Linuxu —
+                včetně rychlejšího vyhledávání na iOS.
               </p>
             </article>
 
             <article class="highlight-card glass-strong">
-              <span class="highlight-kicker">Podle tvé školy</span>
-              <h3 class="highlight-title">12 typů škol &amp; 25 předmětů</h3>
+              <span class="highlight-kicker">Videa &amp; poslech</span>
+              <h3 class="highlight-title">Studiový hlas ElevenLabs</h3>
               <p class="highlight-text">
-                Vyber si profil své střední školy nebo si poskládej vlastní
-                rozvrh z 25 čtyřletých předmětů podle RVP (800+ lekcí) —
-                přizpůsobí se úvod, statistiky i Maturita nanečisto.
+                Interaktivní výuková videa ke všem lekcím i maturitním knihám a
+                poslechová cvičení znějí s předgenerovaným studiovým dabingem
+                ElevenLabs mnohem přirozeněji.
               </p>
             </article>
 
             <article class="highlight-card glass-strong">
-              <span class="highlight-kicker">Rychlý start</span>
-              <h3 class="highlight-title">Interaktivní průvodce</h3>
+              <span class="highlight-kicker">Rychlejší předplatné</span>
+              <h3 class="highlight-title">Stripe platba přímo v aplikaci</h3>
               <p class="highlight-text">
-                Při prvním spuštění si během chvilky nastavíš jazyk, vzhled i
-                typ školy, vyzkoušíš si živou otázku a poznáš všechny studijní
-                nástroje.
+                Platba kartou přes Stripe, správa předplatného i právní stránky
+                se otevírají přímo v aplikaci — po zaplacení se Premium okamžitě
+                odemkne samo, vedle nativního App Store na iOS.
               </p>
             </article>
 
             <article class="highlight-card glass-strong">
-              <span class="highlight-kicker">Na všech platformách</span>
-              <h3 class="highlight-title">App Store &amp; Stripe předplatné</h3>
+              <span class="highlight-kicker">Tým &amp; čitelnost</span>
+              <h3 class="highlight-title">Tvůrci OpenSide &amp; menší displeje</h3>
               <p class="highlight-text">
-                Nativní nákup přes Apple App Store na iOS a přes Stripe na
-                macOS, Windows, Linuxu i Androidu — jedno Premium platí po
-                přihlášení přes Apple i Google všude.
+                V Nastavení přibyla sekce tvůrců Graduately a OpenSide s
+                kontakty a přepínače jazyka i vzhledu se na kompaktních iPhonech
+                přehledně zalamují.
               </p>
             </article>
           </div>
@@ -2020,7 +2020,7 @@
       <section id="stahnout" class="section-download" aria-labelledby="stahnout-heading">
         <div class="container">
           <div class="download-panel glass-strong">
-            <h2 id="stahnout-heading" class="section-title">Stáhni Graduately 1.7</h2>
+            <h2 id="stahnout-heading" class="section-title">Stáhni Graduately 1.8</h2>
             <p class="section-lead">
               Stáhni instalátor pro své zařízení, rozbal ZIP a otevři ho — žádný
               Terminál. Při prvním spuštění tě provede krátký interaktivní
@@ -2110,7 +2110,7 @@
         <div class="container footer-inner glass">
           <p class="footer-brand">Graduately</p>
           <p class="footer-meta">
-            Vzdělávací aplikace k přípravě na maturitu · Verze 1.7 · © 2026 Graduately ·
+            Vzdělávací aplikace k přípravě na maturitu · Verze 1.8 · © 2026 Graduately ·
             <a href="#faq">Časté dotazy</a>
             ·
             <a

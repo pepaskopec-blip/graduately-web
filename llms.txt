@@ -1,6 +1,6 @@
 # Graduately
 
-> Graduately (v1.7) je česká vzdělávací aplikace pro kompletní přípravu na maturitu (státní i školní/profilovou podle RVP). Nabízí 25 čtyřletých předmětů, 800+ lekcí, interaktivní výuková videa s hlasem, 12 přednastavených profilů středních škol, rozbory 82 knih maturitní četby, AI tutora GradAI, testy Maturita nanečisto, PDF taháky, živý C# editor, denní sérii (streak) a žebříček studentů — nativně pro iOS, Android, macOS, Windows i Linux.
+> Graduately (v1.8) je česká vzdělávací aplikace pro kompletní přípravu na maturitu (státní i školní/profilovou podle RVP). Nabízí 25 čtyřletých předmětů, 800+ lekcí, interaktivní výuková videa a poslech se studiovým hlasem ElevenLabs, 12 přednastavených profilů středních škol, rozbory 82 knih maturitní četby, AI tutora GradAI, testy Maturita nanečisto, PDF taháky, živý C# editor, záložku Profil, denní sérii (streak) a žebříček studentů — nativně pro iOS, Android, macOS, Windows i Linux.
 
 ## Hlavní stránky a zdroje
 
@@ -13,7 +13,7 @@
 
 ## Klíčová fakta
 
-- **Verze:** 1.7
+- **Verze:** 1.8
 - **Platformy:** iOS (26+), Android (8+), macOS (Apple Silicon), Windows (x64), Linux (x86_64 AppImage)
 - **Jazyky rozhraní:** Čeština, Angličtina
 - **Ceník:** Free (0 Kč), Měsíční (59 Kč / měsíc), Roční (349 Kč / rok, 7 dní zdarma), Maturitní pass (590 Kč jednorázově navždy)
