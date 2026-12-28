@@ -312,7 +312,7 @@ export const FAQ_ITEMS: FaqItem[] = [
   {
     question: "Na jakých zařízeních si mohu Graduately nainstalovat?",
     answer:
-      "Graduately funguje nativně na 5 platformách: iOS (iPhone a iPad), Android (APK), macOS (Apple Silicon s Liquid Glass rozhraním), Windows (x64) a Linux (AppImage). Po přihlášení přes Apple nebo Google se tvůj postup i předplatné Premium automaticky synchronizují na všech zařízeních.",
+      "Graduately funguje nativně na 5 platformách: iOS (výhradně přes App Store), Android (APK), macOS (Apple Silicon s Liquid Glass rozhraním), Windows (x64) a Linux (AppImage). Po přihlášení přes Apple nebo Google se tvůj postup i předplatné Premium automaticky synchronizují na všech zařízeních.",
   },
   {
     question:
@@ -322,31 +322,28 @@ export const FAQ_ITEMS: FaqItem[] = [
   },
 ];
 
+const builds = "https://raw.githubusercontent.com/pepaskopec-blip/Graduately-releases/builds";
+
 export const DOWNLOAD_PLATFORMS: DownloadPlatform[] = [
   {
     name: "macOS",
-    note: "Apple Silicon (26+) · Nainstalovat Graduately",
-    href: `${RELEASES_REPO_URL}/raw/builds/graduately-installer-macos.zip`,
+    note: "26+ · Apple Silicon · .dmg",
+    href: `${builds}/graduately-macos-arm64.dmg`,
   },
   {
     name: "Windows",
-    note: "x64 · instalátor bez příkazové řádky",
-    href: `${RELEASES_REPO_URL}/raw/builds/graduately-installer-windows.zip`,
+    note: "x64 · .exe",
+    href: `${builds}/graduately-windows-x64.exe`,
   },
   {
     name: "Linux",
-    note: "x86_64 · AppImage instalátor",
-    href: `${RELEASES_REPO_URL}/raw/builds/graduately-installer-linux.zip`,
+    note: "x86_64 · .AppImage",
+    href: `${builds}/graduately-linux-x86_64.AppImage`,
   },
   {
     name: "Android",
-    note: "8+ · přímé stažení APK",
-    href: `${RELEASES_REPO_URL}/raw/builds/graduately-android.apk`,
-  },
-  {
-    name: "iOS",
-    note: "26+ · balíček pro AltStore / Sideloadly",
-    href: `${RELEASES_REPO_URL}/raw/builds/graduately-installer-ios.zip`,
+    note: "8+ · .apk",
+    href: `${builds}/graduately-android.apk`,
   },
 ];
 

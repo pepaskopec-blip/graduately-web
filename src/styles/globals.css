@@ -860,7 +860,7 @@ body {
     transform 0.2s ease;
 }
 
-.platform-link:hover {
+.platform-link[href]:hover {
   background: rgba(255, 255, 255, 0.55);
   transform: translateY(-2px);
 }
@@ -885,7 +885,7 @@ body {
   transition: transform 0.2s ease;
 }
 
-.platform-link:hover .platform-arrow {
+.platform-link[href]:hover .platform-arrow {
   transform: translateX(2px);
 }
 
@@ -1071,7 +1071,7 @@ body {
     padding-right: 3rem;
   }
   .platforms-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(4, minmax(0, 1fr));
   }
   .site-footer {
     padding-left: 3rem;
