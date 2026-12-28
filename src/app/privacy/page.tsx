@@ -89,26 +89,22 @@ export default function PrivacyPage() {
           </li>
           <li>
             <strong>Studijní postup a žebříček:</strong> Seznam dokončených
-            cvičení, přezdívka v žebříčku, XP, série a stav předplatného Premium
-            jsou ukládány v databázi Supabase (region EU – Irsko) chráněné
-            pravidly Row Level Security (RLS).
+            cvičení, výběr školy a předmětů, přezdívku, XP, počet cvičení a sérii ukládáme
+            v Supabase v Irsku. Studijní postup je přístupný přes váš účet.
+            Přezdívka, identifikátor uživatele a výsledky v žebříčku jsou veřejné. Jako přezdívku proto zvolte jméno,
+            které vás osobně neidentifikuje.
           </li>
           <li>
-            <strong>GradAI (studijní asistent):</strong> Dotazy odeslané do
-            GradAI jsou zpracovány výhradně za účelem vygenerování studijní
-            odpovědi a kontroly denního limitu zpráv. Dotazy nejsou prodávány
-            třetím stranám ani používány pro reklamu.
+            <strong>GradAI.</strong> Pro vytvoření odpovědi posíláme službě
+            Google Gemini text dotazu, související zprávy z konverzace a kontext
+            učiva. Nezadávejte osobní ani citlivé údaje. V Supabase evidujeme
+            počet zpráv za den, abychom dodrželi limit 25 zpráv na účet.
           </li>
           <li>
-            <strong>Platby a předplatné (Apple App Store a Stripe):</strong> Na
-            zařízeních iOS probíhají platby prostřednictvím{" "}
-            <strong>Apple App Store</strong> (StoreKit); na ostatních
-            platformách (macOS, Windows, Linux, Android) platby zpracovává
-            platební brána <strong>Stripe</strong> (Stripe Payments Europe,
-            Ltd.). Čísla platebních karet nikdy nevidíme ani neukládáme — v
-            databázi Supabase evidujeme pouze stav tarifu, datum jeho platnosti
-            a případný identifikátor zákazníka Stripe nebo ověřené oprávnění z
-            App Storu pro odemčení Premia napříč zařízeními.
+            <strong>Starší verze.</strong> Aplikace je zdarma. Pokud jste dříve
+            otevřeli platební formulář, mohl být společnosti Stripe předán
+            e-mail a identifikátor účtu. V databázi mohl zůstat identifikátor
+            zákazníka. Čísla karet neukládáme.
           </li>
         </ul>
 
@@ -129,9 +125,9 @@ export default function PrivacyPage() {
 
         <h2>3. Zabezpečení a uchovávání údajů</h2>
         <p>
-          Veškerá komunikace mezi aplikací a servery probíhá šifrovaně přes
+          Komunikace se Supabase probíhá přes
           HTTPS (TLS). Přihlášení využívá standard OAuth 2.0 s ochranou PKCE.
-          Údaje uchováváme pouze po dobu existence vašeho účtu.
+          Údaje pro synchronizaci uchováváme po dobu existence účtu.
         </p>
 
         <h2>4. Vaše práva a smazání účtu</h2>
@@ -140,6 +136,9 @@ export default function PrivacyPage() {
           všech synchronizovaných dat zasláním e-mailu na adresu{" "}
           <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>. Žádost
           vyřídíme bez zbytečného odkladu, nejpozději do 30 dnů.
+          Podle okolností máte také právo na omezení zpracování, přenositelnost
+          údajů a vznesení námitky. Stížnost můžete podat u{" "}
+          <a href="https://uoou.gov.cz/">Úřadu pro ochranu osobních údajů</a>.
         </p>
 
         <hr />
@@ -152,12 +151,13 @@ export default function PrivacyPage() {
           progress and school-track preferences stay strictly on your device.
           When you sign in with Apple or Google, we only store your OAuth
           identifier, display name/email, completed lesson IDs,
-          streak/leaderboard statistics, and daily GradAI quota in Supabase (EU
-          region) protected by Row Level Security. Premium payments are
-          processed securely by <strong>Apple (App Store on iOS)</strong> or{" "}
-          <strong>Stripe</strong> (other platforms); we never see or store card
-          numbers, only your subscription status and entitlement validity to
-          unlock Premium across devices. We do not sell data, run ad trackers,
+          school preferences, streak and public leaderboard statistics, and
+          daily GradAI usage in Supabase (Ireland). Google Gemini receives
+          prompts, recent messages and study context to generate replies.
+          Please avoid sharing personal information. Graduately is free.
+          Earlier checkout sessions may have shared your email and account ID
+          with Stripe and left a customer ID in our database. We do not sell
+          data, run ad trackers,
           or store passwords. To request access or full deletion of your account
           and data, email{" "}
           <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.

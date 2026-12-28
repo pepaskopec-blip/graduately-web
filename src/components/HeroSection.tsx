@@ -11,8 +11,7 @@ export function HeroSection() {
           <div className="hero-badge rise">
             <span className="hero-badge__dot" aria-hidden="true" />
             <span>
-              Verze {APP_VERSION} · Nový Profil, studiový hlas videí &amp; 25
-              předmětů
+              Verze {APP_VERSION} · Všech 25 předmětů zdarma
             </span>
           </div>
           <h1 className="hero-title rise rise-delay-1">Graduately</h1>

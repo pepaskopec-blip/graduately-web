@@ -9,16 +9,16 @@ import {
 
 export function DownloadSection() {
   const [available, setAvailable] = useState(() =>
-    DOWNLOAD_PLATFORMS.filter(({ href }) => !/\.(dmg|exe)$/.test(href)).map(
+    DOWNLOAD_PLATFORMS.filter(({ href }) => !/\.dmg$/.test(href)).map(
       ({ href }) => href
     )
   );
 
-  // The static site can ship before the first signed DMG and Windows installer.
+  // The static site can ship before the first signed DMG.
   useEffect(() => {
     const controller = new AbortController();
     for (const { href } of DOWNLOAD_PLATFORMS) {
-      if (!/\.(dmg|exe)$/.test(href)) continue;
+      if (!/\.dmg$/.test(href)) continue;
       fetch(href, { method: "HEAD", signal: controller.signal })
         .then(({ status }) => {
           if (status === 200) setAvailable((prev) => [...prev, href]);

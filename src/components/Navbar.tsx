@@ -20,9 +20,6 @@ export function Navbar() {
         <a href="#funkce" className="btn-ghost btn-sm">
           Co umí
         </a>
-        <a href="#cenik" className="btn-ghost btn-sm nav-hide-sm">
-          Ceník
-        </a>
         <a href="#faq" className="btn-ghost btn-sm nav-hide-sm">
           Časté dotazy
         </a>

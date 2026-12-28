@@ -80,7 +80,7 @@ export default function EulaPage() {
 
         <h2>1. Udělení licence</h2>
         <p>
-          Aplikace Graduately se neprodává, ale licencuje. Udělujeme vám
+          Licenci k aplikaci Graduately poskytujeme zdarma. Udělujeme vám
           omezenou, nevýhradní, nepřenosnou a odvolatelnou licenci k instalaci a
           používání aplikace Graduately výhradně pro vaši osobní, nekomerční
           přípravu ke studiu a maturitě na zařízeních, která vlastníte nebo
@@ -128,7 +128,7 @@ export default function EulaPage() {
 
         <h2>4. Ustanovení pro zařízení Apple (iOS / macOS)</h2>
         <p>
-          Používáte-li aplikaci Graduately na zařízení Apple (iPhone, iPad,
+          Používáte-li aplikaci Graduately na zařízení Apple (iPhone,
           Mac), berete na vědomí, že tato smlouva je uzavřena výhradně mezi vámi
           a poskytovatelem Graduately, nikoli se společností Apple Inc.
           Společnost Apple nenese žádnou odpovědnost za aplikaci, její obsah,
@@ -159,7 +159,7 @@ export default function EulaPage() {
         </p>
         <ul>
           <li>
-            <strong>License Grant:</strong> Graduately is licensed, not sold.
+            <strong>License Grant:</strong> Graduately is licensed free of charge.
             You are granted a limited, non-exclusive, non-transferable,
             revocable license to install and use Graduately strictly for
             personal, non-commercial educational purposes on devices you own or

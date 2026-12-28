@@ -4,11 +4,11 @@
 
 ## Hlavní stránky a zdroje
 
-- [Hlavní stránka Graduately](https://graduately.skopec.dev/): Přehled aplikace, 25 předmětů podle RVP, 12 typů škol, ukázky funkcí, ceník, časté dotazy a odkazy ke stažení.
-- [Kompletní dokumentace pro AI vyhledávače](https://graduately.skopec.dev/llms-full.txt): Podrobný seznam všech 25 předmětů, 12 profilů škol, funkcí, cen v Kč a odpovědí na časté dotazy (CZ + EN).
-- [Instalátory a vydání (GitHub Releases)](https://github.com/pepaskopec-blip/Graduately-releases): Přímé instalační balíčky pro macOS, Windows, Linux, Android (APK) a iOS.
-- [Zásady ochrany soukromí](https://graduately.skopec.dev/privacy.html): Zpracování údajů, offline režim, OAuth (Apple/Google), Supabase EU a platby App Store / Stripe.
-- [Podmínky používání](https://graduately.skopec.dev/terms.html): Pravidla účtů, tarifů Free a Premium a férového používání.
+- [Hlavní stránka Graduately](https://graduately.skopec.dev/): Přehled aplikace, 25 předmětů podle RVP, 12 typů škol, ukázky funkcí, časté dotazy a odkazy ke stažení.
+- [Kompletní dokumentace pro AI vyhledávače](https://graduately.skopec.dev/llms-full.txt): Podrobný seznam všech 25 předmětů, 12 profilů škol, funkcí, bezplatného přístupu a odpovědí na časté dotazy (CZ + EN).
+- [Instalátory a vydání (GitHub Releases)](https://github.com/pepaskopec-blip/Graduately-releases): Přímé instalační balíčky pro macOS, Windows, Linux, Android (APK).
+- [Zásady ochrany soukromí](https://graduately.skopec.dev/privacy.html): Zpracování údajů, offline režim, OAuth (Apple/Google), Supabase EU a GradAI.
+- [Podmínky používání](https://graduately.skopec.dev/terms.html): Pravidla účtů, synchronizace a férového používání.
 - [Licenční ujednání (EULA)](https://graduately.skopec.dev/eula.html): Licenční podmínky pro všechny podporované platformy.
 
 ## Klíčová fakta
@@ -16,5 +16,5 @@
 - **Verze:** 1.8
 - **Platformy:** iOS (26+), Android (8+), macOS (Apple Silicon), Windows (x64), Linux (x86_64 AppImage)
 - **Jazyky rozhraní:** Čeština, Angličtina
-- **Ceník:** Free (0 Kč), Měsíční (59 Kč / měsíc), Roční (349 Kč / rok, 7 dní zdarma), Maturitní pass (590 Kč jednorázově navždy)
+- **Cena:** Vše zdarma, GradAI má limit 25 zpráv denně po přihlášení.
 - **Kontakt:** pepa.skopec@gmail.com

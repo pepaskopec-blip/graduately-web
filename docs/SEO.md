@@ -35,7 +35,7 @@ Některé vyhledávače (hlavně Google) vyžadují jednorázové ověření vla
 
 4. **AI vyhledávače (ChatGPT, Perplexity, Claude, Gemini)**
    - `robots.txt` explicitně povoluje `OAI-SearchBot`, `ChatGPT-User`, `GPTBot`, `ClaudeBot`, `PerplexityBot` i `Google-Extended`.
-   - `llms.txt` a `llms-full.txt` na kořeni domény poskytují přesný strukturovaný popis aplikace, všech 25 předmětů, 12 typů škol, 82 knih i ceníku.
+   - `llms.txt` a `llms-full.txt` na kořeni domény poskytují přesný strukturovaný popis aplikace, všech 25 předmětů, 12 typů škol, 82 knih a bezplatného přístupu.
 
 5. **Apple Spotlight / Siri (`Applebot`)**
    - `robots.txt` povoluje `Applebot`. Až bude aplikace veřejně v Apple App Storu, přidej do `<head>` v `index.html` ještě `<meta name="apple-itunes-app" content="app-id=TVOJE_APP_ID" />` a přímý odkaz na App Store do JSON-LD (`sameAs` / `installUrl`).

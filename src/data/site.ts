@@ -1,8 +1,8 @@
 export const SITE_URL = "https://graduately.skopec.dev";
 export const APP_VERSION = "1.8";
-export const LAST_MODIFIED = "2026-12-24";
-export const LEGAL_LAST_MODIFIED = "2026-12-15";
-export const LEGAL_LAST_MODIFIED_CS = "15. prosince 2026";
+export const LAST_MODIFIED = "2026-12-28";
+export const LEGAL_LAST_MODIFIED = "2026-12-28";
+export const LEGAL_LAST_MODIFIED_CS = "28. prosince 2026";
 export const CONTACT_EMAIL = "pepa.skopec@gmail.com";
 export const RELEASES_REPO_URL =
   "https://github.com/pepaskopec-blip/Graduately-releases";
@@ -42,15 +42,6 @@ export interface FeatureShowcase {
   };
 }
 
-export interface PricingPlan {
-  name: string;
-  badge?: string;
-  featured?: boolean;
-  price: string;
-  note: string;
-  features: string[];
-}
-
 export interface FaqItem {
   question: string;
   answer: string;
@@ -74,7 +65,7 @@ export const HIGHLIGHTS: HighlightItem[] = [
   {
     kicker: "Přehlednější navigace",
     title: "Nová záložka Profil",
-    text: "Účet, předplatné i celé Nastavení najdeš na jednom místě v záložce Profil na iOS, macOS, Androidu, Windows i Linuxu — včetně rychlejšího vyhledávání na iOS.",
+    text: "Účet i celé Nastavení najdeš na jednom místě v záložce Profil na iOS, macOS, Androidu, Windows i Linuxu — včetně rychlejšího vyhledávání na iOS.",
   },
   {
     kicker: "Videa & poslech",
@@ -82,9 +73,9 @@ export const HIGHLIGHTS: HighlightItem[] = [
     text: "Interaktivní výuková videa ke všem lekcím i maturitním knihám a poslechová cvičení znějí s předgenerovaným studiovým dabingem ElevenLabs mnohem přirozeněji.",
   },
   {
-    kicker: "Rychlejší předplatné",
-    title: "Stripe platba přímo v aplikaci",
-    text: "Platba kartou přes Stripe, správa předplatného i právní stránky se otevírají přímo v aplikaci — po zaplacení se Premium okamžitě odemkne samo, vedle nativního App Store na iOS.",
+    kicker: "Vše zdarma",
+    title: "Vyber si, čím začneš",
+    text: "Můžeš rovnou otevřít kteroukoli lekci, projít si všech 82 knih nebo si vyzkoušet maturitu nanečisto. Nepotřebuješ kartu ani účet.",
   },
   {
     kicker: "Tým & čitelnost",
@@ -238,55 +229,6 @@ export const FEATURE_SHOWCASES: FeatureShowcase[] = [
   },
 ];
 
-export const PRICING_PLANS: PricingPlan[] = [
-  {
-    name: "Free",
-    price: "0 Kč",
-    note: "Na vyzkoušení všech předmětů",
-    features: [
-      "První 3 lekce z 1. ročníku u všech 25 předmětů",
-      "5 ukázkových knih a výuková videa zdarma",
-      "12 typů škol, denní streak a žebříček",
-      "Přihlášení přes Apple i Google",
-    ],
-  },
-  {
-    name: "Měsíční",
-    price: "59 Kč / měs.",
-    note: "Flexibilní na písemky a zkouškové",
-    features: [
-      "Všech 800+ lekcí a 4 ročníky ve 25 předmětech",
-      "Všech 82 maturitních knih + PDF taháky",
-      "GradAI tutor (25 zpráv denně)",
-      "Maturita nanečisto, opakování chyb i sync",
-    ],
-  },
-  {
-    name: "Roční",
-    badge: "Ušetříš 51 %",
-    featured: true,
-    price: "349 Kč / rok",
-    note: "~29 Kč / měsíc · 7 dní zdarma",
-    features: [
-      "Vše z Graduately Premium vč. všech výukových videí",
-      "Neomezené procvičování a C# lab",
-      "GradAI tutor, Maturita nanečisto i PDF",
-      "Cloudová synchronizace na všech zařízeních",
-    ],
-  },
-  {
-    name: "Maturitní pass",
-    price: "590 Kč",
-    note: "Jednorázově · navždy bez předplatného",
-    features: [
-      "Platíš jednou a máš vše napořád",
-      "Všech 25 předmětů, 800+ lekcí i 82 knih",
-      "GradAI tutor, Maturita nanečisto i PDF",
-      "Automatická obnova přes Apple / Google účet",
-    ],
-  },
-];
-
 export const FAQ_ITEMS: FaqItem[] = [
   {
     question: "Pro jaké střední školy a obory je aplikace Graduately určená?",
@@ -302,7 +244,7 @@ export const FAQ_ITEMS: FaqItem[] = [
   {
     question: "Je příprava na maturitu v Graduately zdarma?",
     answer:
-      "Ano. Ve verzi Free (0 Kč) máš zdarma první 3 lekce z 1. ročníku u všech 25 předmětů, 5 ukázkových maturitních knih, vybraná výuková videa, 12 typů škol, denní sérii i žebříček. Graduately Premium odemkne všech 800+ lekcí, 82 knih, testy nanečisto a GradAI tutora — roční tarif navíc nabízí 7 dní zdarma.",
+      "Ano. Všechny lekce, videa, knihy, testy i export do PDF jsou zdarma. Pro synchronizaci a GradAI se přihlas přes Apple nebo Google. GradAI ti odpoví až na 25 zpráv denně.",
   },
   {
     question: "Funguje aplikace i offline bez připojení k internetu?",
@@ -312,7 +254,7 @@ export const FAQ_ITEMS: FaqItem[] = [
   {
     question: "Na jakých zařízeních si mohu Graduately nainstalovat?",
     answer:
-      "Graduately funguje nativně na 5 platformách: iOS (výhradně přes App Store), Android (APK), macOS (Apple Silicon s Liquid Glass rozhraním), Windows (x64) a Linux (AppImage). Po přihlášení přes Apple nebo Google se tvůj postup i předplatné Premium automaticky synchronizují na všech zařízeních.",
+      "Graduately si stáhneš pro Android (APK), Windows (x64) a Linux (AppImage). Verzi pro macOS připravujeme pro Apple Silicon. Verzi pro iPhone budeme distribuovat výhradně přes App Store. Po přihlášení přes Apple nebo Google se tvůj postup automaticky synchronizuje na všech zařízeních.",
   },
   {
     question:
@@ -443,45 +385,10 @@ export function buildHomeJsonLd() {
           "Denní série (streak), body XP, žebříček studentů, záložka Profil a cloudová synchronizace",
         ],
         offers: {
-          "@type": "AggregateOffer",
+          "@type": "Offer",
           priceCurrency: "CZK",
-          lowPrice: "0",
-          highPrice: "590",
-          offerCount: 4,
-          offers: [
-            {
-              "@type": "Offer",
-              name: "Graduately Free",
-              price: "0",
-              priceCurrency: "CZK",
-              availability: "https://schema.org/InStock",
-              url: `${SITE_URL}/#cenik`,
-            },
-            {
-              "@type": "Offer",
-              name: "Graduately Premium Měsíční",
-              price: "59",
-              priceCurrency: "CZK",
-              availability: "https://schema.org/InStock",
-              url: `${SITE_URL}/#cenik`,
-            },
-            {
-              "@type": "Offer",
-              name: "Graduately Premium Roční",
-              price: "349",
-              priceCurrency: "CZK",
-              availability: "https://schema.org/InStock",
-              url: `${SITE_URL}/#cenik`,
-            },
-            {
-              "@type": "Offer",
-              name: "Graduately Maturitní pass (jednorázově)",
-              price: "590",
-              priceCurrency: "CZK",
-              availability: "https://schema.org/InStock",
-              url: `${SITE_URL}/#cenik`,
-            },
-          ],
+          price: "0",
+          url: `${SITE_URL}/#stahnout`,
         },
       },
       {

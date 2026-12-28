@@ -85,9 +85,8 @@ export default function TermsPage() {
             ověřený účet <strong>Apple</strong> či <strong>Google</strong>.
           </li>
           <li>
-            Účet slouží k obnovení oprávnění Graduately Premium na dalších
-            zařízeních, k účasti v žebříčku, k využívání GradAI a (v tarifu
-            Premium) k synchronizaci studijního postupu.
+            Účet slouží k synchronizaci studijního postupu a výběru předmětů,
+            účasti v žebříčku a používání asistenta GradAI.
           </li>
           <li>
             Jste odpovědní za zabezpečení svého účtu Apple nebo Google. Účet je
@@ -96,41 +95,13 @@ export default function TermsPage() {
           </li>
         </ul>
 
-        <h2>2. Free verze a Graduately Premium</h2>
-        <ul>
-          <li>
-            <strong>Free verze (0 Kč):</strong> zpřístupňuje ukázkové lekce z 1.
-            ročníku všech 25 předmětů, vybraná interaktivní výuková videa,
-            přednastavení 12 typů středních škol, vybrané maturitní knihy, denní
-            sérii (streak), žebříček a přihlášení účtu.
-          </li>
-          <li>
-            <strong>Graduately Premium:</strong> odemyká všech 800+ lekcí napříč
-            25 předměty a 4 ročníky, všechna interaktivní výuková videa s
-            hlasem, 82 maturitních knih, GradAI tutora (s denním limitem zpráv
-            pro férové užívání), Maturitu nanečisto, chytré opakování chyb,
-            export taháků do PDF, neomezený C# lab a cloudovou synchronizaci.
-          </li>
-          <li>
-            <strong>Tarify a předplatné:</strong> Měsíční (59 Kč / měsíc), Roční
-            (349 Kč / rok, s možností 7denní zkušební doby 1× na účet) a
-            jednorázový Maturitní pass (590 Kč).
-          </li>
-          <li>
-            Předplatné zakoupené prostřednictvím{" "}
-            <strong>Apple App Store</strong> (na iOS) nebo platební brány{" "}
-            <strong>Stripe</strong> (na ostatních platformách) se automaticky
-            obnovuje na konci zúčtovacího období, pokud jej nezrušíte alespoň 24
-            hodin před koncem aktuálního období v nastavení předplatného svého
-            Apple účtu (v Nastavení iOS) nebo ve Stripe Customer Portalu v
-            nastavení aplikace. Zrušením zastavíte budoucí platby, přičemž
-            přístup zůstává aktivní do konce zaplaceného období.
-          </li>
-          <li>
-            Aktivní oprávnění Premium se na jiném zařízení obnoví automaticky po
-            přihlášení ke stejnému účtu Apple nebo Google.
-          </li>
-        </ul>
+        <h2>2. Bezplatný přístup</h2>
+        <p>
+          Graduately je zdarma. Všechny lekce, videa, knihy, cvičení, testy a
+          export do PDF jsou dostupné bez nákupu a bez registrace. Některé
+          funkce vyžadují internetové připojení. Po přihlášení můžete zdarma
+          synchronizovat postup a poslat asistentovi GradAI až 25 zpráv denně.
+        </p>
 
         <h2>3. Studijní obsah a AI asistent GradAI</h2>
         <ul>
@@ -168,8 +139,7 @@ export default function TermsPage() {
 
         <h2>5. Ukončení, změny a rozhodné právo</h2>
         <p>
-          Službu můžeme průběžně aktualizovat, rozšiřovat nebo upravovat ceny
-          pro nová období (s předchozím oznámením). Svůj účet můžete kdykoli
+          Službu můžeme průběžně aktualizovat a rozšiřovat. Svůj účet můžete kdykoli
           zrušit zasláním žádosti na{" "}
           <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>. Tyto podmínky
           se řídí právním řádem České republiky; povinná práva spotřebitelů
@@ -197,25 +167,10 @@ export default function TermsPage() {
             Account sharing or resale is prohibited.
           </li>
           <li>
-            <strong>Free &amp; Premium Plans:</strong> The Free tier includes
-            sample Year-1 lessons across all 25 subjects, sample interactive
-            video lessons, 12 school-type presets, sample books, daily streak,
-            leaderboard, and sign-in. Graduately Premium (Monthly 59 CZK, Yearly
-            349 CZK with a 7-day trial once per account, or one-time Graduation
-            Pass 590 CZK) unlocks all 800+ lessons across 25 subjects and 4
-            years, all interactive video lessons with voiceover, 82 books,
-            GradAI tutor (fair-use daily limit), mock exams, mistake review, PDF
-            sheets, unlimited C# lab, and cloud sync.
-          </li>
-          <li>
-            <strong>Auto-Renewal &amp; Cancellation:</strong> Subscriptions
-            purchased via the <strong>Apple App Store</strong> (on iOS) or{" "}
-            <strong>Stripe</strong> (on other platforms) renew automatically
-            unless cancelled at least 24 hours before the end of the current
-            period in your Apple Account settings (iOS Settings) or through the
-            Stripe Customer Portal (accessible from app Settings). Active
-            entitlements restore automatically when signing in with the same
-            Apple or Google account on another device.
+            <strong>Free access.</strong> All lessons, videos, books, exercises,
+            tests and PDF exports are free without registration. Some features
+            require internet access. Sign in to sync progress and send up to
+            25 messages per day to GradAI at no charge.
           </li>
           <li>
             <strong>Educational &amp; AI Disclaimer:</strong> Lessons, quizzes,

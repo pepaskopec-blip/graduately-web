@@ -665,98 +665,6 @@ body {
   display: block;
 }
 
-/* Pricing */
-.section-pricing {
-  padding: 3rem 1.25rem;
-}
-
-.pricing-grid {
-  margin-top: 2rem;
-  display: grid;
-  gap: 1rem;
-}
-
-.plan-card {
-  border-radius: 24px;
-  padding: 1.6rem;
-  display: flex;
-  flex-direction: column;
-  gap: 0.75rem;
-}
-
-.plan-card--featured {
-  border-color: color-mix(in srgb, var(--accent) 55%, white);
-  background: rgba(255, 250, 246, 0.72);
-}
-
-.plan-head {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.5rem;
-}
-
-.plan-name {
-  margin: 0;
-  font-family: var(--font-display);
-  font-size: 1.35rem;
-  font-weight: 600;
-  color: var(--ink);
-}
-
-.plan-badge {
-  display: inline-block;
-  padding: 0.25rem 0.65rem;
-  border-radius: 999px;
-  font-size: 0.72rem;
-  font-weight: 700;
-  background: var(--accent);
-  color: #fffaf6;
-}
-
-.plan-price {
-  margin: 0;
-  font-family: var(--font-display);
-  font-size: 1.9rem;
-  font-weight: 600;
-  color: var(--ink);
-  line-height: 1.1;
-}
-
-.plan-note {
-  margin: 0;
-  font-size: 0.875rem;
-  color: var(--ink-muted);
-}
-
-.plan-list {
-  margin: 0.5rem 0 0;
-  padding: 0;
-  list-style: none;
-  display: grid;
-  gap: 0.45rem;
-  font-size: 0.9rem;
-  color: var(--ink);
-}
-
-.plan-list li {
-  display: flex;
-  align-items: baseline;
-  gap: 0.5rem;
-}
-
-.plan-check {
-  color: var(--teal);
-  font-weight: 700;
-  flex-shrink: 0;
-}
-
-.pricing-footnote {
-  margin: 1.5rem 0 0;
-  font-size: 0.875rem;
-  color: var(--ink-muted);
-}
-
 /* FAQ */
 .section-faq {
   padding: 3rem 1.25rem;
@@ -988,14 +896,8 @@ body {
   .feature-media {
     padding: 1.5rem;
   }
-  .section-pricing {
-    padding: 4rem 2rem;
-  }
   .section-faq {
     padding: 4rem 2rem;
-  }
-  .pricing-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   .section-download {
     padding: 5.5rem 2rem;
@@ -1055,16 +957,9 @@ body {
   .feature-card--reverse > :first-child {
     order: 2;
   }
-  .section-pricing {
-    padding-left: 3rem;
-    padding-right: 3rem;
-  }
   .section-faq {
     padding-left: 3rem;
     padding-right: 3rem;
-  }
-  .pricing-grid {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
   }
   .section-download {
     padding-left: 3rem;

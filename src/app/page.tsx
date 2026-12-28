@@ -6,7 +6,6 @@ import { FeaturesSection } from "@/components/FeaturesSection";
 import { HeroSection } from "@/components/HeroSection";
 import { HighlightsSection } from "@/components/HighlightsSection";
 import { JsonLd } from "@/components/JsonLd";
-import { PricingSection } from "@/components/PricingSection";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SubjectsSection } from "@/components/SubjectsSection";
 import { buildHomeJsonLd, SITE_URL } from "@/data/site";
@@ -94,7 +93,6 @@ export default function HomePage() {
           <HighlightsSection />
           <SubjectsSection />
           <FeaturesSection />
-          <PricingSection />
           <FaqSection />
           <DownloadSection />
         </main>

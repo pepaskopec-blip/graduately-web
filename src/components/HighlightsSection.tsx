@@ -13,8 +13,8 @@ export function HighlightsSection() {
         </h2>
         <p className="section-lead">
           Graduately {APP_VERSION} přináší novou záložku Profil se sjednoceným
-          Nastavením, studiový hlas ElevenLabs pro videa i poslech, platby přímo
-          v aplikaci a doladěné rozhraní napříč všemi platformami.
+          Nastavením, studiový hlas ElevenLabs pro videa i poslech
+          a bezplatný přístup ke všem studijním nástrojům.
         </p>
 
         <div className="highlights-grid">
